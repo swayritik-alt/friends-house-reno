@@ -120,6 +120,6 @@ cd ../Interiors/V33 && node build.cjs
 - The [Freeform board](https://www.icloud.com/freeform/081g2UZBS-DN_IZoGWbj5Gf-g) with the sketch and site photos (lives in iCloud; export it if the photos are needed).
 - The [Pinterest reference video](https://pin.it/5PSmcchDS).
 - Sessions for the earlier studio room and kitchen work were not found on the source Mac; their files are here.
-- `kitchen-mobile/make` steps in `Kitchen/Angles/export.sh` refer to site photos in a temporary folder; the copies used are in `kitchen-mobile/dist/*/before.jpg`.
+- `Kitchen/Angles/export.sh` reads site photos from a temporary folder that may be gone; the copies used are in `kitchen-mobile/dist/*/before.jpg`.
 - The raw Codex session file (about 300 MB) stays on the source Mac.
 - `node_modules/` (restore with `npm ci`).
