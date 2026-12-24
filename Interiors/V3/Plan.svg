@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="1350" viewBox="0 0 960 1350">
+<rect x="0" y="0" width="960" height="1350" fill="#faf9f4"/>
+<text transform="translate(55 55) rotate(0)" fill="#476865" font-family="Arial" font-size="16" text-anchor="start" font-weight="700">ROOM 01     /     FURNITURE STUDY     03</text>
+<text transform="translate(55 114) rotate(0)" fill="#203d3c" font-family="Arial" font-size="38" text-anchor="start" font-weight="700">One oak surface, from desk to bed</text>
+<text transform="translate(55 151) rotate(0)" fill="#203d3c" font-family="Arial" font-size="19" text-anchor="start" font-weight="400">Plan view   •   12 ft × 10.3 ft   •   Existing walls and openings retained</text>
+<g transform="translate(115 245) scale(5)">
+<rect x="0" y="0" width="144" height="123.6" fill="#f0e9dd"/>
+<path d="M4 0H0V123.6 M48 0H87.4 M135.4 0H144V123.6H42" fill="none" stroke="#203d3c" stroke-width="1.7" stroke-dasharray="none"/>
+<path d="M4 0V44 M48 0 A44 44 0 0 1 4 44" fill="none" stroke="#476865" stroke-width="0.45" stroke-dasharray="none"/>
+<path d="M87.4 0h48" fill="none" stroke="#a45325" stroke-width="0.8" stroke-dasharray="2 1"/>
+<text transform="translate(26 -4) rotate(0)" fill="#203d3c" font-family="Arial" font-size="3.3" text-anchor="middle" font-weight="700">44″ door</text>
+<text transform="translate(111 -4) rotate(0)" fill="#203d3c" font-family="Arial" font-size="3.3" text-anchor="middle" font-weight="700">48″ opening*</text>
+<rect x="61" y="1" width="75" height="54" rx="2" fill="#fffdf8" stroke="#83694e" stroke-width=".3"/>
+<rect x="67" y="1.3" width="14" height="53.4" fill="#85885e"/>
+<rect x="117" y="4" width="16" height="22" rx="2" fill="#ede3cf" stroke="#83694e" stroke-width=".3"/>
+<rect x="117" y="30" width="16" height="22" rx="2" fill="#ede3cf" stroke="#83694e" stroke-width=".3"/>
+<text transform="translate(99 26) rotate(0)" fill="#203d3c" font-family="Arial" font-size="3.3" text-anchor="middle" font-weight="700">Double bed</text>
+<text transform="translate(99 32) rotate(0)" fill="#203d3c" font-family="Arial" font-size="3.3" text-anchor="middle" font-weight="700">54 × 75″</text>
+<path d="M136 1H143.8V123.4H96V105.6H118V55H136Z" fill="#d5a46e" stroke="#916a43" stroke-width=".35"/>
+<text transform="translate(141 28) rotate(-90)" fill="#203d3c" font-family="Arial" font-size="3.3" text-anchor="middle" font-weight="700">8″ ledge</text>
+<text transform="translate(124 80) rotate(-90)" fill="#203d3c" font-family="Arial" font-size="3.3" text-anchor="middle" font-weight="700">26″ deep desk</text>
+<rect x="138" y="61" width="1.6" height="32" rx="0" fill="#203d3c" stroke="#83694e" stroke-width=".3"/>
+<rect x="128" y="68" width="5" height="18" rx="0.6" fill="#665847" stroke="#83694e" stroke-width=".3"/>
+<rect x="90" y="65" width="26" height="26" rx="5" fill="#a5a68a" stroke="#83694e" stroke-width=".3"/>
+<path d="M93 69V87" fill="none" stroke="#203d3c" stroke-width="0.7" stroke-dasharray="none"/>
+<path d="M89 78H64m4 -4l-4 4 4 4" fill="none" stroke="#476865" stroke-width="0.5" stroke-dasharray="none"/>
+<text transform="translate(76 73) rotate(0)" fill="#203d3c" font-family="Arial" font-size="2.9" text-anchor="middle" font-weight="700">Pull back</text>
+<rect x="42" y="99.6" width="54" height="24" rx="0" fill="#e1d6c6" stroke="#83694e" stroke-width=".3"/>
+<path d="M44 101h50M69 101v21" fill="none" stroke="#476865" stroke-width="0.4" stroke-dasharray="none"/>
+<text transform="translate(69 111) rotate(0)" fill="#203d3c" font-family="Arial" font-size="3.3" text-anchor="middle" font-weight="700">Sliding wardrobe</text>
+<text transform="translate(69 117) rotate(0)" fill="#203d3c" font-family="Arial" font-size="3.3" text-anchor="middle" font-weight="700">54 × 24″</text>
+<text transform="translate(120 115) rotate(0)" fill="#203d3c" font-family="Arial" font-size="3.3" text-anchor="middle" font-weight="700">48 × 18″ return</text>
+<rect x="1" y="48" width="2" height="32" fill="#203d3c"/>
+<text transform="translate(8 64) rotate(-90)" fill="#203d3c" font-family="Arial" font-size="3.3" text-anchor="middle" font-weight="700">Pivot TV</text>
+<path d="M18 50v82" fill="none" stroke="#476865" stroke-width="0.5" stroke-dasharray="2 2"/>
+<text transform="translate(21 139) rotate(0)" fill="#203d3c" font-family="Arial" font-size="3.3" text-anchor="middle" font-weight="700">42″ passage</text>
+<text transform="translate(32 69) rotate(0)" fill="#203d3c" font-family="Arial" font-size="3.3" text-anchor="middle" font-weight="700">61″ at foot</text>
+<path d="M2 58h58m-58 -1v2m58 -2v2" fill="none" stroke="#476865" stroke-width="0.35" stroke-dasharray="none"/>
+<path d="M148 55h6m-3 0v68.6m-3 0h6" fill="none" stroke="#476865" stroke-width="0.4" stroke-dasharray="none"/>
+<text transform="translate(157 89) rotate(-90)" fill="#203d3c" font-family="Arial" font-size="3.3" text-anchor="middle" font-weight="700">68.6″ overall</text>
+</g>
+<text transform="translate(55 1005) rotate(0)" fill="#476865" font-family="Arial" font-size="16" text-anchor="start" font-weight="700">BUILT-IN DETAIL    /    FACING THE RIGHT WALL</text>
+<text transform="translate(55 1045) rotate(0)" fill="#203d3c" font-family="Arial" font-size="22" text-anchor="start" font-weight="700">Keep the oak top level at 29″. Reduce its depth behind the pillows.</text>
+<text transform="translate(55 1084) rotate(0)" fill="#203d3c" font-family="Arial" font-size="19" text-anchor="start" font-weight="400">The 18″ return overlaps the main run, leaving 50.6″ of straight seating space.</text>
+<text transform="translate(55 1116) rotate(0)" fill="#203d3c" font-family="Arial" font-size="19" text-anchor="start" font-weight="400">Use the return for the PC and charging. Keep drawers out of the chair opening.</text>
+<text transform="translate(55 1148) rotate(0)" fill="#203d3c" font-family="Arial" font-size="19" text-anchor="start" font-weight="400">Set the lit display shelf above the monitor and check sitting height over the bed.</text>
+<path d="M55 1190H900" fill="none" stroke="#b4c4bc" stroke-width="1" stroke-dasharray="none"/>
+<text transform="translate(55 1230) rotate(0)" fill="#476865" font-family="Arial" font-size="17" text-anchor="start" font-weight="400">* Check the window sill, blind and sash before fixing the bed. Allow 1″ at the wall.</text>
+<text transform="translate(55 1263) rotate(0)" fill="#476865" font-family="Arial" font-size="17" text-anchor="start" font-weight="400">Confirm finished wall dimensions, frame thickness and TV swing before fabrication.</text>
+<text transform="translate(55 1296) rotate(0)" fill="#476865" font-family="Arial" font-size="17" text-anchor="start" font-weight="400">Mattress footprint shown. The bed has one open long side.</text>
+</svg>

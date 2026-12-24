@@ -1,0 +1,154 @@
+import * as T from 'three'
+const {sin,cos,PI,abs,pow,sqrt,min,max,ceil}=Math,V=T.Vector3
+export function create(mat){
+const s=new T.Scene()
+let seed=14;function rand(){seed=seed*16807%2147483647;return seed/2147483647}
+const oak='oak',ink='#242320',iv='#eee7d9',linen='linen',led='led',cream='#e6dbca',br='#73604a'
+function m(g,c,x=0,y=0,z=0){let a=new T.Mesh(g,mat(c));a.userData.glass=c==='glass';a.position.set(x,y,z);s.add(a);return a}
+function edit(g,fn){let a=g.attributes.position;for(let i=0;i<a.count;i++){let u=g.attributes.uv;a.setXYZ(i,...fn(a.getX(i),a.getY(i),a.getZ(i),u.getX(i),u.getY(i)))}a.needsUpdate=true;g.computeVertexNormals();return g}
+function b(x,y,z,w,h,d,c,r=0,step=2){
+let dims=[w,h,d],g=new T.BoxGeometry(w,h,d,...dims.map(t=>ceil(t/step)+(r?4:0)))
+if(r){r=min(r,w/2,h/2,d/2);edit(g,(a,k,l)=>{let q=new V(a,k,l),cl=q.clone().clamp(new V(-w/2+r,-h/2+r,-d/2+r),new V(w/2-r,h/2-r,d/2-r));return cl.add(q.sub(cl).normalize().multiplyScalar(r)).toArray()})}
+return m(g,c,x,y,z)}
+function ball(x,y,z,w,h,d,c){let o=m(new T.SphereGeometry(1,24,16),c,x,y,z);o.scale.set(w,h,d);return o}
+function cyl(x,y,z,a,h,c,r=a){return m(new T.CylinderGeometry(a,r,h,28),c,x,y,z)}
+function rod(a,k,r,c){let p=new V(...a),q=new V(...k),d=q.clone().sub(p),o=cyl(...p.lerp(q,.5).toArray(),r,d.length(),c);o.quaternion.setFromUnitVectors(new V(0,1,0),d.normalize());return o}
+function cord(list,r,c){return m(new T.TubeGeometry(new T.CatmullRomCurve3(list.map(p=>new V(...p))),40,r,7,false),c)}
+function plane(x,y,z,w,h,c,rot){let o=m(new T.PlaneGeometry(w,h,20,16),c,x,y,z);o.rotation.y=rot;return o}
+// Shell and skirtings
+b(72,-.68,62,146,1,126,br)
+for(let i=0;i<6;i++)for(let j=0;j<6;j++)b(12+24*i,-.28,12+24*j,23.95,.56,23.95,'stone',.06,1)
+b(72,97,62,146,2,126,'plaster');b(-1,48,62,2,96,124,'plaster');b(145,48,62,2,96,124,'plaster');b(93,48,124.6,102,96,2,'plaster');b(72,48,-1,144,96,2,cream)
+for(let x of [.24,143.76])b(x,1.8,62,.5,3.6,124,'stone',.1)
+b(21,89,124,42,14,2,'plaster');b(20,-.5,159,44,1,72,'stone');b(21,43,192,44,86,2,cream);for(let x of [-1,43])b(x,43,159,2,86,72,'plaster');b(21,83,158,42,2,70,iv)
+for(let x of [1,41])b(x,41,124,1.9,82,3.3,oak,.15)
+b(21,81,124,42,2,3.3,oak,.15);b(21,40,190,36,80,2,oak);b(21,40,188.9,32,77,.4,'woodV');b(9,39,188,1,7,1,ink)
+// Pleated curtain, ripple variation at hem
+for(let j=0;j<2;j++){
+let g=new T.PlaneGeometry(1,1,360,70)
+edit(g,(a,k,l,u,v)=>{let x=72*u+72*j,t=x*1.11+.4*sin(x*.32)+.22*cos(v*5+x*.18)+.27*sin(x*.56+v*2)
+return [x+(1-v)*.22*sin(t+v*4),.35+95*v+.2*sin(t*1.1)*(1-v),(3.25+(1.5+.32*cos(x*.46+v))*(sin(t)+.235*sin(2*t+.8))+.075*sin(t*4)+.29*sin(x*.81+v*3)+.22*sin(x*.23+v*6))*(1-.86*T.MathUtils.smoothstep(x,43,58)*(1-T.MathUtils.smoothstep(v,0.28,.61)))]})
+m(g,'curtain')}
+b(72,95.3,7,144,1.4,1.3,iv);b(72,95.5,6,144,.45,.7,led)
+for(let [x,z,d] of [[1.6,62,109],[142.4,29,50]]){b(x,85,z,3.2,1.05,d,iv,.13);b(x,85.6,z,1.5,.2,d-1,led)}
+b(2,45,64,2.1,21,37,ink,.32);plane(3.08,45,64,36.6,20.54,'tv',PI/2);b(3.09,34.6,64,.15,.14,1,br)
+const bedStart=s.children.length
+// Oak platform, rounded padded mattress
+b(104,3,36,69,6,48,oak,.8);b(103,6,36,73,.4,51,led);b(103,9,36,75,6,53,oak,.6)
+b(103,16,36,75,9,54,linen,2.6,.85)
+b(144,14.7,36,8,29.4,54,oak,.22);b(144,29.5,36,1.4,.3,54,led)
+// cloth in material coordinates, curved over foot and both sides
+function throwSheet(start,end,drop,c,up){
+let g=new T.PlaneGeometry(1,1,218,238)
+edit(g,(_,a,k,u,v)=>{
+let xx=start+(end-start)*u,zz=36+(.5-v)*(54+2*drop)
+let dx=max(0,70-xx),dz=max(0,abs(zz-36)-24.5),sx=Math.sign(zz-36)
+function bend(t){let R=up?6.65:4.28;return R*sin(min(PI/2,t/R))+.095*max(0,t-R*1.57)}
+function fall(t){return 4*(1-cos(min(PI/2,t/4)))+max(0,t-2*PI)}
+let wrinkles=.28*sin(xx*.47+zz*.38+sin(zz*.55))+.21*cos(zz*.76+sin(xx*.4))+.13*sin(zz*1.35-xx*.5)+.09*sin(xx*1.9+.54*zz)
+let quilt=c==='olive'? .57*pow(abs(sin(xx*PI/4.5+.09*sin(zz))*sin(zz*PI/4.5+.05*cos(xx))),.27):0
+let x=xx+dx-bend(dx)+min(1,dx/7)*wrinkles*1.27+.7*pow(u,9)*sin(zz*.21)
+let z=zz-sx*(dz-bend(dz))+min(1,dz/7)*wrinkles*1.27
+let y=21.7+up-Math.hypot(fall(dx),fall(dz))+wrinkles*.7+quilt+.97*pow(u,16)+.55*sin(xx*.18+zz*.08)
+return [x,max(1.1,y),z]})
+let a=g.attributes.uv;for(let i=0;i<a.count;i++)a.setXY(i,a.getX(i)*(end-start),a.getY(i)*(54+2*drop))
+m(g,c)}
+throwSheet(102,139,5,linen,0);throwSheet(45,111,14,'olive',1.32)
+function pillow(x,y,z,w,h,col,tilt){
+let g=new T.SphereGeometry(1,86,48)
+let f=(a,p)=>Math.sign(a)*pow(abs(a),p)
+edit(g,(a,k,l)=>{let u=f(l,.52),v=f(k,.52),wr=.51*sin(30*u+7*v)*v**4+.43*cos(34*v+u*9)*u**4+.15*cos(12*u+4*v)
+return [f(a,.7)*4.6+wr,v*(h/2+1.35*u**6),u*(w/2+1.3*v**6)]})
+let rim=[]
+for(let j=0;j<65;j++){let t=2*PI*j/64,u=f(cos(t),.52),v=f(sin(t),.52)
+rim.push([x-v*h*.5*sin(tilt),y+v*(h/2+.95*u**6)*cos(tilt),z+u*(w/2+1.3*v**6)])}
+cord(rim,.08,col);let o=m(g,col,x,y,z);o.rotation.z=tilt}
+pillow(133,28,23.5,23,16,linen,-.35);pillow(132,28,48.8,23,16,linen,-.43);pillow(124,28,36,16,14,'oliveP',-.28)
+b(143.42,56,36,1.1,26,42,br,.14);plane(142.85,56,36,41,25,'art',-PI/2)
+for(let o of s.children.slice(bedStart)){
+ o.position.z-=8
+ if(o.position.y<42)o.position.x-=4.5
+ if(o.material===undefined)continue
+ if(o.geometry.attributes.position.count>40000)edit(o.geometry,(x,y,z)=>[x,y,Math.max(9,z)])}
+// Wardrobe and open shelf tower, both face the TV
+b(132.7,47.8,82,22.6,95.6,54,'woodV',.1)
+for(let i=0;i<2;i++){
+let z=68.65+i*26.7
+b(120.7+i*.66,48,z,1.1,93.8,26.95,iv,.12)
+b(120+i*.66,46,z+(i?11:-11),.5,23,.52,ink,.17)}
+b(81,28.15,116.3,78,1.7,14.6,oak,.15)
+b(132,14.4,116.3,24,28.8,14.6,iv,.1)
+b(143.5,62,116.3,.8,67,14.6,'woodV')
+for(let z of [109.35,123.25])b(132,62,z,24,67,.7,'woodV')
+for(let y of [28.6,45.3,62,78.7,95.4]){
+ b(132,y,116.3,24,.8,14.6,oak,.09)
+ if(y>30)b(122,y-.54,116.3,.65,.24,13.6,led)}
+for(let y of [78.7,95.4])b(121,y-.54,113.1,2,.24,.65,led)
+plant(127,29,116,4.2)
+for(let j=0;j<4;j++)b(127,46.35+j*1.32,116,9,1.3,7,[ink,cream,br,iv][j],.1)
+ball(112,66.4,116,3.6,4,3.6,cream);cyl(112,70.4,116,1.65,2,cream)
+for(let j=0;j<5;j++)b(108+j*1.52,83.95,116,1.46,9.7,7,[br,cream,ink,iv,br][j])
+for(let x of [100.4,119.45])b(x,78.7,110,.65,34,.8,ink,.08)
+for(let y of [62,95.4])b(110,y,110,19,.65,.8,ink,.06)
+plane(110,78.7,110,18.8,33,'glass',Math.PI)
+b(118,70,109.4,.4,7,.65,ink,.13)
+function turn(start,x,z){
+for(let o of s.children.slice(start)){o.position.set(x-o.position.z,o.position.y,o.position.x+z);o.rotateOnWorldAxis(new V(0,1,0),-PI/2)}}
+let upper=s.children.length
+// Aligned oak boards with an uninterrupted open corner and a shared lighting channel
+b(143.6,78.7,84,.8,33.4,78,'woodV')
+for(let y of [62,78.7,95.4])b(137.4,y,84,12.6,.8,78,oak,.06)
+for(let z of [84,103,123])b(137.4,78.7,z,12.6,32.6,.68,'woodV')
+b(131,78.7,113,1,34,19.7,iv,.13)
+for(let z of [84,103])b(131,78.7,z,.65,33.4,.42,ink)
+for(let y of [78.7,95.4])b(133.5,y-.54,74,.65,.24,58,led)
+b(136,61.44,84,.65,.24,77,led)
+for(let i=0;i<7;i++){
+let h=7+rand()*5,z=86+i*1.52
+b(137,79.1+h/2,z,7,h,1.49,[br,iv,'#a6a183',cream,ink,iv,br][i])
+for(let y of [80,81,77+h])b(133.45,y,z,.06,.12,1.37,'#cdaf7f')}
+for(let [y,z] of [[79.1,74]]){ball(137,y+4,z,3.8,4,3.8,y===60?iv:ink);cyl(137,y+8,z,1.35,2,y===60?iv:ink);}
+// Plant pots and folded leaves
+function plant(x,y,z,size){
+cyl(x,y+size*.48,z,size*.55,size,cream,size*.44);cyl(x,y+size,z,size*.51,.15,'#3e3324')
+for(let i=0;i<15;i++){
+let a=2.4*i,dx=cos(a),dz=sin(a),h=size*(.7+rand()*1.05),w=size*(.55+rand()*.98)
+let g=new T.PlaneGeometry(1,1,6,12)
+edit(g,(_,p,q,u,v)=>{let t=(u-.5)*sin(v*PI)*size*.58;return [dx*w*v-dz*t,h*(1.75*v-v*v*(1+rand()*.015))+.32*abs(t),dz*w*v+dx*t]})
+m(g,['#627638','#465521','#7a8948'][i%3],x,y+size,z)}}
+plant(137,62.4,74,4.7);turn(upper,165,-20.4);plant(104,29,117,4.5);let monitor=s.children.length
+// Monitor, mouse pad, keys
+b(138,42,84,1.25,16.5,29,ink,.29);plane(137.33,42.15,84,28.4,15.96,'screen',-PI/2)
+b(139,42,84,2,5,5,ink);turn(monitor,153,-17);let keys=s.children.length
+b(125,29.1,87,11,.16,31,'#3a3832',.08);b(125,29.5,82,5.8,.62,16,ink,.24)
+for(let i=0;i<6;i++)for(let j=0;j<16;j++)b(122.7+i*.92,30,74.9+j*.95,.79,.48,.82,(i+j)%7?'#353639':'#555657',.09)
+ball(125,29.66,97,2.15,.92,1.32,ink)
+turn(keys,153,-10);let headphones=s.children.length
+cyl(136,29.3,105,3.7,.55,ink);cyl(136,34.8,105,.29,11,ink)
+cord([[136,35,101],[136,40,101],[136,42,105],[136,40,109],[136,35,109]],.57,ink)
+for(let z of [101.4,108.6]){
+ball(136,35,z,2.1,2.55,1.2,ink);let sign=z<105?-1:1
+cyl(136,35,z+sign,1.8,.6,'#49443e').rotation.x=PI/2
+cyl(136,35,z+sign*1.3,1.5,.22,ink).rotation.x=PI/2}
+rod([136,40.9,103],[136,40.9,107],.52,ink)
+turn(headphones,153,-19);keys=s.children.length
+for(let i=0;i<6;i++)for(let j=0;j<16;j++)b(122.7+i*.92,30.25,74.9+j*.95,.08,.02,.19,'#aaa398')
+b(122.7,30.19,81.5,.82,.26,5.6,ink,.1)
+b(125.66,30.57,97,.77,.1,.16,br)
+turn(keys,153,-10);upper=s.children.length
+for(let i=0;i<9;i++){
+let x=83+rand()*7,h=7+rand()*5,z=88+i*1.44
+b(137,62.4+h/2,z,7,h,1.42,[br,iv,'#647464',ink][i%4])
+b(133.45,63.7,z,.06,.11,1.3,'#cdaf7f')}
+for(let j=0;j<3;j++)b(137,62.96+j*1.15,79,6,1.12,7,[ink,cream,br][j])
+
+turn(upper,165,-20.4);let chair=s.children.length
+// Task chair
+cyl(103,10,84,1.2,13,br);cyl(103,6,84,1.66,7,ink)
+for(let i=0;i<5;i++){let a=PI*2*i/5,x=103+11*cos(a),z=84+11*sin(a);rod([103,5,84],[x,2.9,z],.59,ink);cyl(x,1.44,z,1.37,1.8,ink).rotation.x=PI/2}
+b(103,17.5,84,18,4,19,linen,1.96,.65)
+cord([[102,15,84],[94,15,84],[92,21,84],[91,30,84]],.95,br)
+let back=b(93,29,84,3,18,20,cream,1.49,.55)
+edit(back.geometry,(x,y,z)=>[x+.023*z*z-.145*y,y,z*(1+.008*y)])
+for(let z of [73.7,94.3]){cord([[104,16,84],[103,17,z],[102,24,z]],.54,br);b(103,25,z,11,1.3,2.3,cream,.64)}
+turn(chair,153,-7);return s}

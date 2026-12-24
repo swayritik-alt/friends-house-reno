@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="1350" viewBox="0 0 960 1350">
+<rect x="0" y="0" width="960" height="1350" fill="#faf9f4"/>
+<text transform="translate(52 51) rotate(0)" fill="#476865" font-family="Arial" font-size="16" text-anchor="start" font-weight="700">ROOM 01     /     CEILING CONCEPT     07</text>
+<text transform="translate(52 108) rotate(0)" fill="#203d3c" font-family="Arial" font-size="39" text-anchor="start" font-weight="700">A single illuminated curtain wall</text>
+<text transform="translate(52 150) rotate(0)" fill="#203d3c" font-family="Arial" font-size="19" text-anchor="start" font-weight="400">Ceiling plan   •   12 ft × 10.3 ft   •   Same orientation as the furniture plan</text>
+<g transform="translate(64 246) scale(3.8)">
+<rect x="0" y="0" width="144" height="123.6" fill="#f1ebdd"/>
+<path d="M0 0V123.6H144V0H0" fill="none" stroke="#203d3c" stroke-width="1" stroke-dasharray="none"/>
+<path d="M4 0H48M96 0H144" fill="none" stroke="#568997" stroke-width="1.8" stroke-dasharray="none"/>
+<rect x="0" y="1" width="144" height="6" fill="#f5dba7"/>
+<path d="M0 4q1.5 -3 3 0t3 0q1.5 -3 3 0t3 0q1.5 -3 3 0t3 0q1.5 -3 3 0t3 0q1.5 -3 3 0t3 0q1.5 -3 3 0t3 0q1.5 -3 3 0t3 0q1.5 -3 3 0t3 0q1.5 -3 3 0t3 0q1.5 -3 3 0t3 0q1.5 -3 3 0t3 0q1.5 -3 3 0t3 0q1.5 -3 3 0t3 0q1.5 -3 3 0t3 0q1.5 -3 3 0t3 0q1.5 -3 3 0t3 0q1.5 -3 3 0t3 0q1.5 -3 3 0t3 0q1.5 -3 3 0t3 0q1.5 -3 3 0t3 0q1.5 -3 3 0t3 0q1.5 -3 3 0t3 0q1.5 -3 3 0t3 0q1.5 -3 3 0t3 0" fill="none" stroke="#a45325" stroke-width="0.38" stroke-dasharray="none"/>
+<path d="M0 7H144" fill="none" stroke="#df912c" stroke-width="0.9" stroke-dasharray="none"/>
+<path d="M4 1V44M48 1A44 44 0 0 1 4 44" fill="none" stroke="#476865" stroke-width="0.4" stroke-dasharray="1 1"/>
+<path d="M48 14H94M48 14l4 -2m-4 2l4 2M94 14l-4 -2m4 2l-4 2" fill="none" stroke="#476865" stroke-width="0.4" stroke-dasharray="none"/>
+<text transform="translate(71 21) rotate(0)" fill="#203d3c" font-family="Arial" font-size="4.1" text-anchor="middle" font-weight="400">Gather here</text>
+<text transform="translate(25 -5) rotate(0)" fill="#203d3c" font-family="Arial" font-size="4.6" text-anchor="middle" font-weight="400">Door</text>
+<text transform="translate(120 -5) rotate(0)" fill="#203d3c" font-family="Arial" font-size="4.6" text-anchor="middle" font-weight="400">Window</text>
+<text transform="translate(72 -14) rotate(0)" fill="#a45325" font-family="Arial" font-size="5" text-anchor="middle" font-weight="700">12 ft concealed track + COB strip</text>
+<rect x="137" y="7" width="6" height="116" fill="#dbbbaa"/>
+<text transform="translate(140.5 65) rotate(-90)" fill="#203d3c" font-family="Arial" font-size="4" text-anchor="middle" font-weight="400">Pipe side • confirm route</text>
+<text transform="translate(9 65) rotate(-90)" fill="#203d3c" font-family="Arial" font-size="4.5" text-anchor="middle" font-weight="400">TV wall</text>
+<text transform="translate(130 65) rotate(-90)" fill="#203d3c" font-family="Arial" font-size="4.5" text-anchor="middle" font-weight="400">Bed + desk wall</text>
+<circle cx="31" cy="32" r="4" fill="#ffe6a9"/><circle cx="31" cy="32" r="1.8" fill="white" stroke="#996234" stroke-width=".5"/>
+<circle cx="31" cy="89" r="4" fill="#ffe6a9"/><circle cx="31" cy="89" r="1.8" fill="white" stroke="#996234" stroke-width=".5"/>
+<circle cx="101" cy="32" r="4" fill="#ffe6a9"/><circle cx="101" cy="32" r="1.8" fill="white" stroke="#996234" stroke-width=".5"/>
+<circle cx="101" cy="89" r="4" fill="#ffe6a9"/><circle cx="101" cy="89" r="1.8" fill="white" stroke="#996234" stroke-width=".5"/>
+<text transform="translate(68 60) rotate(0)" fill="#203d3c" font-family="Arial" font-size="6" text-anchor="middle" font-weight="700">Flat matte white</text>
+<text transform="translate(68 69) rotate(0)" fill="#203d3c" font-family="Arial" font-size="4.8" text-anchor="middle" font-weight="400">6″ proposed drop</text>
+</g>
+<text transform="translate(644 263) rotate(0)" fill="#203d3c" font-family="Arial" font-size="19" text-anchor="start" font-weight="700">01    Curtain pocket</text>
+<text transform="translate(644 294) rotate(0)" fill="#476865" font-family="Arial" font-size="17" text-anchor="start" font-weight="400">Allow 8″ from the wall</text>
+<text transform="translate(644 318) rotate(0)" fill="#476865" font-family="Arial" font-size="17" text-anchor="start" font-weight="400">as a starting point. Test</text>
+<text transform="translate(644 342) rotate(0)" fill="#476865" font-family="Arial" font-size="17" text-anchor="start" font-weight="400">the folds at the bed.</text>
+<text transform="translate(644 410) rotate(0)" fill="#203d3c" font-family="Arial" font-size="19" text-anchor="start" font-weight="700">02    Door access</text>
+<text transform="translate(644 441) rotate(0)" fill="#476865" font-family="Arial" font-size="17" text-anchor="start" font-weight="400">Draw the door panel</text>
+<text transform="translate(644 465) rotate(0)" fill="#476865" font-family="Arial" font-size="17" text-anchor="start" font-weight="400">right and the window</text>
+<text transform="translate(644 489) rotate(0)" fill="#476865" font-family="Arial" font-size="17" text-anchor="start" font-weight="400">panel left. Keep fabric</text>
+<text transform="translate(644 513) rotate(0)" fill="#476865" font-family="Arial" font-size="17" text-anchor="start" font-weight="400">out of the door swing.</text>
+<text transform="translate(644 573) rotate(0)" fill="#203d3c" font-family="Arial" font-size="19" text-anchor="start" font-weight="700">03    Light control</text>
+<text transform="translate(644 604) rotate(0)" fill="#476865" font-family="Arial" font-size="17" text-anchor="start" font-weight="400">Dim the four downlights</text>
+<text transform="translate(644 628) rotate(0)" fill="#476865" font-family="Arial" font-size="17" text-anchor="start" font-weight="400">separately from the</text>
+<text transform="translate(644 652) rotate(0)" fill="#476865" font-family="Arial" font-size="17" text-anchor="start" font-weight="400">warm 3000 K curtain</text>
+<text transform="translate(644 676) rotate(0)" fill="#476865" font-family="Arial" font-size="17" text-anchor="start" font-weight="400">wash. Positions indicative.</text>
+<path d="M52 761H908" fill="none" stroke="#b4c4bc" stroke-width="1" stroke-dasharray="none"/>
+<text transform="translate(52 807) rotate(0)" fill="#476865" font-family="Arial" font-size="16" text-anchor="start" font-weight="700">SECTION THROUGH THE CURTAIN POCKET     /     CONCEPT ONLY</text>
+<rect x="62" y="869" width="467" height="22" fill="#bfbeb6"/>
+<rect x="62" y="887" width="19" height="242" fill="#bfbeb6"/>
+<text transform="translate(65 857) rotate(0)" fill="#203d3c" font-family="Arial" font-size="16" text-anchor="start" font-weight="400">Existing slab</text>
+<rect x="144" y="891" width="45" height="10" fill="#203d3c"/>
+<rect x="163" y="900" width="6" height="18" fill="#203d3c"/>
+<rect x="140" y="916" width="52" height="210" fill="#e6d2b0"/>
+<path d="M148 918v208" fill="none" stroke="#c6a36e" stroke-width="3" stroke-dasharray="none"/>
+<path d="M162 918v208" fill="none" stroke="#c6a36e" stroke-width="3" stroke-dasharray="none"/>
+<path d="M176 918v208" fill="none" stroke="#c6a36e" stroke-width="3" stroke-dasharray="none"/>
+<rect x="241" y="913" width="10" height="98" fill="#203d3c"/>
+<rect x="241" y="1001" width="286" height="10" fill="#203d3c"/>
+<path d="M237 963L192 990V1100Z" fill="#f9df9f"/>
+<rect x="231" y="953" width="10" height="20" fill="#a45325"/>
+<path d="M81 1039H241M81 1032v14M241 1032v14" fill="none" stroke="#203d3c" stroke-width="1" stroke-dasharray="none"/>
+<rect x="142" y="1026" width="38" height="26" fill="#faf9f4"/>
+<text transform="translate(161 1045) rotate(0)" fill="#203d3c" font-family="Arial" font-size="18" text-anchor="middle" font-weight="400">8″</text>
+<path d="M480 891v110M474 891h12M474 1001h12" fill="none" stroke="#203d3c" stroke-width="1" stroke-dasharray="none"/>
+<text transform="translate(456 951) rotate(0)" fill="#203d3c" font-family="Arial" font-size="18" text-anchor="middle" font-weight="400">6″</text>
+<text transform="translate(274 970) rotate(0)" fill="#a45325" font-family="Arial" font-size="16" text-anchor="start" font-weight="400">Concealed COB</text>
+<path d="M245 963H269" fill="none" stroke="#a45325" stroke-width="1" stroke-dasharray="none"/>
+<text transform="translate(274 1039) rotate(0)" fill="#203d3c" font-family="Arial" font-size="16" text-anchor="start" font-weight="400">Finished ceiling</text>
+<text transform="translate(562 860) rotate(0)" fill="#203d3c" font-family="Arial" font-size="19" text-anchor="start" font-weight="700">At the pipe corner</text>
+<text transform="translate(562 891) rotate(0)" fill="#476865" font-family="Arial" font-size="17" text-anchor="start" font-weight="400">Measure from slab to the lowest</text>
+<text transform="translate(562 915) rotate(0)" fill="#476865" font-family="Arial" font-size="17" text-anchor="start" font-weight="400">pipe fitting or clamp. Check room</text>
+<text transform="translate(562 939) rotate(0)" fill="#476865" font-family="Arial" font-size="17" text-anchor="start" font-weight="400">for framing and board below it.</text>
+<text transform="translate(562 963) rotate(0)" fill="#476865" font-family="Arial" font-size="17" text-anchor="start" font-weight="400"></text>
+<text transform="translate(562 987) rotate(0)" fill="#476865" font-family="Arial" font-size="17" text-anchor="start" font-weight="400">If the pipe enters the pocket,</text>
+<text transform="translate(562 1011) rotate(0)" fill="#476865" font-family="Arial" font-size="17" text-anchor="start" font-weight="400">close off that end locally and</text>
+<text transform="translate(562 1035) rotate(0)" fill="#476865" font-family="Arial" font-size="17" text-anchor="start" font-weight="400">check the track and light can</text>
+<text transform="translate(562 1059) rotate(0)" fill="#476865" font-family="Arial" font-size="17" text-anchor="start" font-weight="400">continue past it before ordering.</text>
+<path d="M52 1170H908" fill="none" stroke="#b4c4bc" stroke-width="1" stroke-dasharray="none"/>
+<text transform="translate(52 1211) rotate(0)" fill="#203d3c" font-family="Arial" font-size="21" text-anchor="start" font-weight="700">Before fabrication</text>
+<text transform="translate(52 1250) rotate(0)" fill="#203d3c" font-family="Arial" font-size="18" text-anchor="start" font-weight="400">Check door head clearance, curtain stack depth and the bed gap with actual hardware.</text>
+<text transform="translate(52 1285) rotate(0)" fill="#203d3c" font-family="Arial" font-size="18" text-anchor="start" font-weight="400">Keep service points accessible. Confirm the final drop and track support on site.</text>
+</svg>

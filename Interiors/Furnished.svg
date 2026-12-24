@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="1350" viewBox="0 0 960 1350">
+<rect x="0" y="0" width="960" height="1350" fill="#faf9f4"/>
+<text transform="translate(53 49) rotate(0)" fill="#476865" font-family="Arial" font-size="15" text-anchor="start" font-weight="700">HOUSE RENO    /    FURNITURE PLAN</text>
+<text transform="translate(906 49) rotate(0)" fill="#a45325" font-family="Arial" font-size="15" text-anchor="end" font-weight="700">TEAK + OLIVE     01</text>
+<path d="M53 71H906" fill="none" stroke="#b4c4bc" stroke-width="1" stroke-dasharray="none"/>
+<g transform="translate(150 170)">
+<rect x="0" y="0" width="336" height="1016.4" fill="#f2ebdc"/>
+<rect x="0" y="288.4" width="98" height="406" fill="#f2ebdc"/>
+<rect x="98" y="288.4" width="238" height="140" fill="#ece6db"/>
+<rect x="98" y="428.4" width="238" height="126" fill="#f1eadc"/>
+<rect x="98" y="554.4" width="238" height="140" fill="#e5e6e3"/>
+<path d="M119.63636363636364 558v133" fill="none" stroke="#afb9b4" stroke-width="1.6" stroke-dasharray="none"/>
+<path d="M141.27272727272728 558v133" fill="none" stroke="#afb9b4" stroke-width="1.6" stroke-dasharray="none"/>
+<path d="M162.9090909090909 558v133" fill="none" stroke="#afb9b4" stroke-width="1.6" stroke-dasharray="none"/>
+<path d="M184.54545454545456 558v133" fill="none" stroke="#afb9b4" stroke-width="1.6" stroke-dasharray="none"/>
+<path d="M206.1818181818182 558v133" fill="none" stroke="#afb9b4" stroke-width="1.6" stroke-dasharray="none"/>
+<path d="M227.8181818181818 558v133" fill="none" stroke="#afb9b4" stroke-width="1.6" stroke-dasharray="none"/>
+<path d="M249.45454545454547 558v133" fill="none" stroke="#afb9b4" stroke-width="1.6" stroke-dasharray="none"/>
+<path d="M271.0909090909091 558v133" fill="none" stroke="#afb9b4" stroke-width="1.6" stroke-dasharray="none"/>
+<path d="M292.72727272727275 558v133" fill="none" stroke="#afb9b4" stroke-width="1.6" stroke-dasharray="none"/>
+<path d="M314.3636363636364 558v133" fill="none" stroke="#afb9b4" stroke-width="1.6" stroke-dasharray="none"/>
+<path d="M0 0V1016.4H10 M94 1016.4H164 M280 1016.4H336V0H316 M204 0H112.667 M10 0H-5" fill="none" stroke="#203d3c" stroke-width="10" stroke-dasharray="none"/>
+<path d="M98 288.4H336 M98 344.4V428.4H336 M98 554.4H155 M281 554.4H336 M98 694.4H336" fill="none" stroke="#203d3c" stroke-width="7" stroke-dasharray="none"/>
+<path d="M98 288.4V694.4" fill="none" stroke="#476865" stroke-width="1.3" stroke-dasharray="4 6"/>
+<path d="M10 0V102.67 M112.67 0 A102.67 102.67 0 0 1 10 102.67 M10 1016.4V932.4 M94 1016.4 A84 84 0 0 0 10 932.4 M98 288.4h56 M98 344.4 A56 56 0 0 0 154 288.4" fill="none" stroke="#476865" stroke-width="1.8" stroke-dasharray="none"/>
+<path d="M164 1012.4H280V1020.4H164Z M222 1012.4v8" fill="none" stroke="#328093" stroke-width="3" stroke-dasharray="none"/>
+<path d="M204 0H316 M155 554.4H281" fill="none" stroke="#a45325" stroke-width="4" stroke-dasharray="8 5"/>
+<text transform="translate(61 -15) rotate(0)" fill="#203d3c" font-family="Arial" font-size="15" text-anchor="middle" font-weight="400">3′ 8″ door</text>
+<text transform="translate(260 -15) rotate(0)" fill="#a45325" font-family="Arial" font-size="16" text-anchor="middle" font-weight="700">4 ft ?</text>
+<text transform="translate(52 1046) rotate(0)" fill="#203d3c" font-family="Arial" font-size="15" text-anchor="middle" font-weight="400">3 ft door</text>
+<text transform="translate(222 1046) rotate(0)" fill="#203d3c" font-family="Arial" font-size="15" text-anchor="middle" font-weight="400">Window</text>
+<rect x="157" y="48" width="175" height="126" rx="6" fill="#fffdf7" stroke="#715e49" stroke-width="1"/>
+<rect x="324" y="45" width="7" height="132" rx="3" fill="#c79869" stroke="#715e49" stroke-width="1"/>
+<rect x="282" y="54" width="36" height="53.0" rx="7" fill="#efe4ce" stroke="#715e49" stroke-width="1"/>
+<rect x="282" y="115.0" width="36" height="53.0" rx="7" fill="#efe4ce" stroke="#715e49" stroke-width="1"/>
+<rect x="163" y="49" width="33" height="124" fill="#888a60"/>
+<text transform="translate(238 108.0) rotate(0)" fill="#203d3c" font-family="Arial" font-size="15" text-anchor="middle" font-weight="700">Double</text>
+<text transform="translate(238 127.0) rotate(0)" fill="#203d3c" font-family="Arial" font-size="13" text-anchor="middle" font-weight="400">54 × 75″</text>
+<rect x="6" y="113" width="5" height="78" fill="#203d3c"/>
+<text transform="translate(28 152) rotate(-90)" fill="#203d3c" font-family="Arial" font-size="14" text-anchor="middle" font-weight="700">TV</text>
+<rect x="196" y="234.4" width="135" height="52" rx="3" fill="#c79869" stroke="#715e49" stroke-width="1"/>
+<text transform="translate(263 265.4) rotate(0)" fill="#203d3c" font-family="Arial" font-size="15" text-anchor="middle" font-weight="700">Wardrobe</text>
+<path d="M200 238.4h126" fill="none" stroke="#795531" stroke-width="2" stroke-dasharray="none"/>
+<rect x="99" y="241.4" width="97" height="44" rx="3" fill="#e4c299" stroke="#715e49" stroke-width="1"/>
+<text transform="translate(147 261.4) rotate(0)" fill="#203d3c" font-family="Arial" font-size="14" text-anchor="middle" font-weight="700">Desk</text>
+<rect x="108" y="195" width="39" height="44" rx="10" fill="#888a60" stroke="#715e49" stroke-width="1"/>
+<path d="M111 204h33" fill="none" stroke="#fffdf7" stroke-width="2" stroke-dasharray="none"/>
+<rect x="150" y="817" width="182" height="140" rx="6" fill="#fffdf7" stroke="#715e49" stroke-width="1"/>
+<rect x="324" y="814" width="7" height="146" rx="3" fill="#c79869" stroke="#715e49" stroke-width="1"/>
+<rect x="282" y="823" width="36" height="60.0" rx="7" fill="#efe4ce" stroke="#715e49" stroke-width="1"/>
+<rect x="282" y="891.0" width="36" height="60.0" rx="7" fill="#efe4ce" stroke="#715e49" stroke-width="1"/>
+<rect x="163" y="818" width="33" height="138" fill="#888a60"/>
+<text transform="translate(238 884.0) rotate(0)" fill="#203d3c" font-family="Arial" font-size="15" text-anchor="middle" font-weight="700">Queen</text>
+<text transform="translate(238 903.0) rotate(0)" fill="#203d3c" font-family="Arial" font-size="13" text-anchor="middle" font-weight="400">60 × 78″</text>
+<rect x="6" y="821" width="5" height="78" fill="#203d3c"/>
+<text transform="translate(28 860) rotate(-90)" fill="#203d3c" font-family="Arial" font-size="14" text-anchor="middle" font-weight="700">TV</text>
+<rect x="196" y="696.4" width="135" height="52" rx="3" fill="#c79869" stroke="#715e49" stroke-width="1"/>
+<text transform="translate(263 727.4) rotate(0)" fill="#203d3c" font-family="Arial" font-size="15" text-anchor="middle" font-weight="700">Wardrobe</text>
+<path d="M200 743.4h126" fill="none" stroke="#795531" stroke-width="2" stroke-dasharray="none"/>
+<rect x="99" y="697.4" width="97" height="37" rx="3" fill="#e4c299" stroke="#715e49" stroke-width="1"/>
+<text transform="translate(147 723.4) rotate(0)" fill="#203d3c" font-family="Arial" font-size="14" text-anchor="middle" font-weight="700">Vanity</text>
+<circle cx="135" cy="760" r="17" fill="#888a60" stroke="#806442"/>
+<text transform="translate(83 150) rotate(0)" fill="#203d3c" font-family="Arial" font-size="20" text-anchor="middle" font-weight="700">01</text>
+<text transform="translate(83 895) rotate(0)" fill="#203d3c" font-family="Arial" font-size="20" text-anchor="middle" font-weight="700">02</text>
+<text transform="translate(50 500) rotate(-90)" fill="#476865" font-family="Arial" font-size="15" text-anchor="middle" font-weight="400">3.5 ft passage</text>
+<rect x="102" y="385" width="56" height="39" rx="3" fill="#c79869" stroke="#715e49" stroke-width="1"/>
+<rect x="109" y="390" width="42" height="26" rx="3" fill="#fffdf7" stroke="#715e49" stroke-width="1"/>
+<circle cx="130" cy="403" r="2" fill="#203d3c" stroke="#806442"/>
+<rect x="159" y="406" width="81" height="18" rx="3" fill="#d4c9b6" stroke="#715e49" stroke-width="1"/>
+<rect x="180" y="351" width="39" height="58" rx="17" fill="#fffdf7" stroke="#715e49" stroke-width="1"/>
+<rect x="186" y="358" width="27" height="37" rx="13" fill="#f4eee5" stroke="#715e49" stroke-width="1"/>
+<rect x="242" y="292" width="89" height="132" fill="#c1c4a2"/>
+<path d="M242 360v64" fill="none" stroke="#54898c" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="285" cy="310" r="9" fill="#fffdf7" stroke="#806442"/>
+<text transform="translate(286 354) rotate(0)" fill="#203d3c" font-family="Arial" font-size="13" text-anchor="middle" font-weight="700">Shower</text>
+<text transform="translate(200 332) rotate(0)" fill="#203d3c" font-family="Arial" font-size="13" text-anchor="middle" font-weight="700">WC</text>
+<text transform="translate(131 376) rotate(0)" fill="#203d3c" font-family="Arial" font-size="13" text-anchor="middle" font-weight="400">Basin</text>
+<rect x="100" y="432" width="232" height="54" rx="3" fill="#dfd1b6" stroke="#715e49" stroke-width="1"/>
+<rect x="278" y="485" width="54" height="65" rx="3" fill="#dfd1b6" stroke="#715e49" stroke-width="1"/>
+<rect x="102" y="433" width="53" height="52" rx="3" fill="#888a60" stroke="#715e49" stroke-width="1"/>
+<text transform="translate(128 464) rotate(0)" fill="#fffdf7" font-family="Arial" font-size="13" text-anchor="middle" font-weight="700">Fridge</text>
+<rect x="178" y="438" width="58" height="40" rx="3" fill="#203d3c" stroke="#715e49" stroke-width="1"/>
+<circle cx="193" cy="458" r="11" fill="#75736a" stroke="#806442"/>
+<circle cx="221" cy="458" r="11" fill="#75736a" stroke="#806442"/>
+<rect x="285" y="492" width="40" height="48" rx="3" fill="#fffdf7" stroke="#715e49" stroke-width="1"/>
+<circle cx="305" cy="517" r="3" fill="#203d3c" stroke="#806442"/>
+<text transform="translate(182 525) rotate(0)" fill="#203d3c" font-family="Arial" font-size="15" text-anchor="middle" font-weight="700">Kitchen</text>
+<circle cx="281" cy="617" r="11" fill="#fff4cb" stroke="#806442"/>
+<circle cx="304" cy="639" r="11" fill="#fff4cb" stroke="#806442"/>
+<circle cx="306" cy="605" r="11" fill="#fff4cb" stroke="#806442"/>
+<path d="M0 -41V-75 M336 -41V-75 M0 -62H336 M-5 -57l10 -10 M331 -57l10 -10" fill="none" stroke="#476865" stroke-width="1.4" stroke-dasharray="none"/>
+<rect x="133" y="-77" width="70" height="27" fill="#faf9f4"/>
+<text transform="translate(168 -56) rotate(0)" fill="#476865" font-family="Arial" font-size="18" text-anchor="middle" font-weight="700">12 ft</text>
+<path d="M379 0V1016.4" fill="none" stroke="#476865" stroke-width="1.2" stroke-dasharray="none"/>
+<path d="M369 0h20 M375 4l8 -8" fill="none" stroke="#476865" stroke-width="1.2" stroke-dasharray="none"/>
+<path d="M369 288.4h20 M375 292.4l8 -8" fill="none" stroke="#476865" stroke-width="1.2" stroke-dasharray="none"/>
+<path d="M369 428.4h20 M375 432.4l8 -8" fill="none" stroke="#476865" stroke-width="1.2" stroke-dasharray="none"/>
+<path d="M369 554.4h20 M375 558.4l8 -8" fill="none" stroke="#476865" stroke-width="1.2" stroke-dasharray="none"/>
+<path d="M369 694.4h20 M375 698.4l8 -8" fill="none" stroke="#476865" stroke-width="1.2" stroke-dasharray="none"/>
+<path d="M369 1016.4h20 M375 1020.4l8 -8" fill="none" stroke="#476865" stroke-width="1.2" stroke-dasharray="none"/>
+<rect x="365" y="100.19999999999999" width="28" height="88" fill="#faf9f4"/>
+<text transform="translate(385 144.2) rotate(-90)" fill="#476865" font-family="Arial" font-size="17" text-anchor="middle" font-weight="400">10.3 ft</text>
+<rect x="365" y="314.4" width="28" height="88" fill="#faf9f4"/>
+<text transform="translate(385 358.4) rotate(-90)" fill="#476865" font-family="Arial" font-size="17" text-anchor="middle" font-weight="400">5 ft</text>
+<rect x="365" y="447.4" width="28" height="88" fill="#faf9f4"/>
+<text transform="translate(385 491.4) rotate(-90)" fill="#476865" font-family="Arial" font-size="17" text-anchor="middle" font-weight="400">4.5 ft</text>
+<rect x="365" y="580.4" width="28" height="88" fill="#faf9f4"/>
+<text transform="translate(385 624.4) rotate(-90)" fill="#476865" font-family="Arial" font-size="17" text-anchor="middle" font-weight="400">5 ft</text>
+<rect x="365" y="811.4" width="28" height="88" fill="#faf9f4"/>
+<text transform="translate(385 855.4) rotate(-90)" fill="#476865" font-family="Arial" font-size="17" text-anchor="middle" font-weight="400">11.5 ft</text>
+<path d="M-56 0V1016.4" fill="none" stroke="#476865" stroke-width="1.2" stroke-dasharray="none"/>
+<path d="M-66 0h20 M-60 4l8 -8" fill="none" stroke="#476865" stroke-width="1.2" stroke-dasharray="none"/>
+<path d="M-66 1016.4h20 M-60 1020.4l8 -8" fill="none" stroke="#476865" stroke-width="1.2" stroke-dasharray="none"/>
+<rect x="-70" y="464.2" width="28" height="88" fill="#faf9f4"/>
+<text transform="translate(-50 508.2) rotate(-90)" fill="#476865" font-family="Arial" font-size="17" text-anchor="middle" font-weight="400">≈ 36.3 ft</text>
+</g>
+<path d="M601 138H913" fill="none" stroke="#c6bcaa" stroke-width="1" stroke-dasharray="none"/>
+<text transform="translate(607 164) rotate(0)" fill="#203d3c" font-family="Arial" font-size="21" text-anchor="start" font-weight="700">01   Bedroom + study</text>
+<text transform="translate(607 193) rotate(0)" fill="#476865" font-family="Arial" font-size="16" text-anchor="start" font-weight="400">A 42″ desk meets a 60″ sliding</text>
+<text transform="translate(607 215) rotate(0)" fill="#476865" font-family="Arial" font-size="16" text-anchor="start" font-weight="400">wardrobe. Tuck the chair toward</text>
+<text transform="translate(607 237) rotate(0)" fill="#476865" font-family="Arial" font-size="16" text-anchor="start" font-weight="400">the passage end of the desk.</text>
+<text transform="translate(607 259) rotate(0)" fill="#476865" font-family="Arial" font-size="16" text-anchor="start" font-weight="400">Allow about 25″ between the</text>
+<text transform="translate(607 281) rotate(0)" fill="#476865" font-family="Arial" font-size="16" text-anchor="start" font-weight="400">bed and the wardrobe.</text>
+<path d="M601 342H913" fill="none" stroke="#c6bcaa" stroke-width="1" stroke-dasharray="none"/>
+<text transform="translate(607 368) rotate(0)" fill="#203d3c" font-family="Arial" font-size="21" text-anchor="start" font-weight="700">Bathroom</text>
+<text transform="translate(607 397) rotate(0)" fill="#476865" font-family="Arial" font-size="16" text-anchor="start" font-weight="400">On your right as you enter, a 24″</text>
+<text transform="translate(607 419) rotate(0)" fill="#476865" font-family="Arial" font-size="16" text-anchor="start" font-weight="400">basin precedes the concealed-</text>
+<text transform="translate(607 441) rotate(0)" fill="#476865" font-family="Arial" font-size="16" text-anchor="start" font-weight="400">tank WC. The last 3 ft form the</text>
+<text transform="translate(607 463) rotate(0)" fill="#476865" font-family="Arial" font-size="16" text-anchor="start" font-weight="400">shower behind a glass screen.</text>
+<path d="M601 512H913" fill="none" stroke="#c6bcaa" stroke-width="1" stroke-dasharray="none"/>
+<text transform="translate(607 538) rotate(0)" fill="#203d3c" font-family="Arial" font-size="21" text-anchor="start" font-weight="700">L-shaped kitchen</text>
+<text transform="translate(607 567) rotate(0)" fill="#476865" font-family="Arial" font-size="16" text-anchor="start" font-weight="400">Use the bathroom wall for a low</text>
+<text transform="translate(607 589) rotate(0)" fill="#476865" font-family="Arial" font-size="16" text-anchor="start" font-weight="400">fridge, two burners and prep.</text>
+<text transform="translate(607 611) rotate(0)" fill="#476865" font-family="Arial" font-size="16" text-anchor="start" font-weight="400">The sink turns onto the right wall.</text>
+<text transform="translate(607 633) rotate(0)" fill="#476865" font-family="Arial" font-size="16" text-anchor="start" font-weight="400">A 24″ counter leaves a 30″ aisle.</text>
+<path d="M601 681H913" fill="none" stroke="#c6bcaa" stroke-width="1" stroke-dasharray="none"/>
+<text transform="translate(607 707) rotate(0)" fill="#203d3c" font-family="Arial" font-size="21" text-anchor="start" font-weight="700">Stairs + passage</text>
+<text transform="translate(607 736) rotate(0)" fill="#476865" font-family="Arial" font-size="16" text-anchor="start" font-weight="400">Three opal globes hang over the</text>
+<text transform="translate(607 758) rotate(0)" fill="#476865" font-family="Arial" font-size="16" text-anchor="start" font-weight="400">void. Keep the passage free of</text>
+<text transform="translate(607 780) rotate(0)" fill="#476865" font-family="Arial" font-size="16" text-anchor="start" font-weight="400">storage and light the steps low</text>
+<text transform="translate(607 802) rotate(0)" fill="#476865" font-family="Arial" font-size="16" text-anchor="start" font-weight="400">along the wall.</text>
+<path d="M601 859H913" fill="none" stroke="#c6bcaa" stroke-width="1" stroke-dasharray="none"/>
+<text transform="translate(607 885) rotate(0)" fill="#203d3c" font-family="Arial" font-size="21" text-anchor="start" font-weight="700">02   Bedroom + dressing</text>
+<text transform="translate(607 914) rotate(0)" fill="#476865" font-family="Arial" font-size="16" text-anchor="start" font-weight="400">A 42″ dressing table with a lit</text>
+<text transform="translate(607 936) rotate(0)" fill="#476865" font-family="Arial" font-size="16" text-anchor="start" font-weight="400">oval mirror and tucked stool sits</text>
+<text transform="translate(607 958) rotate(0)" fill="#476865" font-family="Arial" font-size="16" text-anchor="start" font-weight="400">next to the sliding wardrobe.</text>
+<text transform="translate(607 980) rotate(0)" fill="#476865" font-family="Arial" font-size="16" text-anchor="start" font-weight="400">Both TVs face the beds.</text>
+<path d="M601 1044H913" fill="none" stroke="#c6bcaa" stroke-width="1" stroke-dasharray="none"/>
+<text transform="translate(607 1070) rotate(0)" fill="#203d3c" font-family="Arial" font-size="21" text-anchor="start" font-weight="700">Before fabrication</text>
+<text transform="translate(607 1099) rotate(0)" fill="#476865" font-family="Arial" font-size="16" text-anchor="start" font-weight="400">Check clear sizes, plumbing, stair</text>
+<text transform="translate(607 1121) rotate(0)" fill="#476865" font-family="Arial" font-size="16" text-anchor="start" font-weight="400">headroom and appliance depths.</text>
+<text transform="translate(607 1143) rotate(0)" fill="#476865" font-family="Arial" font-size="16" text-anchor="start" font-weight="400">Dashed amber marks indicate</text>
+<text transform="translate(607 1165) rotate(0)" fill="#476865" font-family="Arial" font-size="16" text-anchor="start" font-weight="400">unconfirmed openings.</text>
+<path d="M53 1260H906" fill="none" stroke="#b4c4bc" stroke-width="1" stroke-dasharray="none"/>
+<text transform="translate(53 1299) rotate(0)" fill="#476865" font-family="Arial" font-size="16" text-anchor="start" font-weight="400">Approved outline   /   Decimal feet   /   Furniture sizes are nominal</text>
+<text transform="translate(906 1299) rotate(0)" fill="#a45325" font-family="Arial" font-size="16" text-anchor="end" font-weight="700">Concept only</text>
+</svg>

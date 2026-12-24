@@ -1,0 +1,16 @@
+#usda 1.0
+(
+    metersPerUnit = 1
+    upAxis = "Y"
+    subLayers = [@Room.usdz@]
+)
+def Camera "Cam" {
+    float horizontalAperture = 36
+    float verticalAperture = 36
+    float focalLength = 48
+    double3 xformOp:translate = (0,1,0)
+    float xformOp:rotateY = -32
+    float xformOp:rotateX = -38
+    double3 xformOp:translate:offset = (0,0,10)
+    uniform token[] xformOpOrder = ["xformOp:translate","xformOp:rotateY","xformOp:rotateX","xformOp:translate:offset"]
+}

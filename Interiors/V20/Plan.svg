@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="1350" viewBox="0 0 960 1350">
+<rect x="0" y="0" width="960" height="1350" fill="#faf9f4"/>
+<text transform="translate(55 55) rotate(0)" fill="#476865" font-family="Arial" font-size="16" text-anchor="start" font-weight="700">ROOM 01     /     ALTERNATIVE LAYOUT     20</text>
+<text transform="translate(55 114) rotate(0)" fill="#203d3c" font-family="Arial" font-size="38" text-anchor="start" font-weight="700">Bed on the passage wall</text>
+<text transform="translate(55 151) rotate(0)" fill="#203d3c" font-family="Arial" font-size="19" text-anchor="start" font-weight="400">12 ft × 10.3 ft   /   Proposed furniture sizes in inches   /   Top view</text>
+<g transform="translate(115 245) scale(5)">
+<rect x="0" y="0" width="144" height="123.6" fill="#f0e9dd"/>
+<path d="M4 0H0V123.6 M48 0H96 M144 0V123.6H42" fill="none" stroke="#203d3c" stroke-width="1.7" stroke-dasharray="none"/>
+<path d="M4 0V44 M48 0 A44 44 0 0 1 4 44" fill="none" stroke="#476865" stroke-width="0.45" stroke-dasharray="none"/>
+<path d="M96 0h48" fill="none" stroke="#528b96" stroke-width="1.2" stroke-dasharray="none"/>
+<text transform="translate(26 -4) rotate(0)" fill="#203d3c" font-family="Arial" font-size="3.3" text-anchor="middle" font-weight="700">44″ door</text>
+<text transform="translate(120 -4) rotate(0)" fill="#203d3c" font-family="Arial" font-size="3.3" text-anchor="middle" font-weight="700">48″ window</text>
+<rect x="0" y="1" width="144" height="5" fill="#ebc999"/>
+<path d="M0 4q1.5 -3 3 0t3 0q1.5 -3 3 0t3 0q1.5 -3 3 0t3 0q1.5 -3 3 0t3 0q1.5 -3 3 0t3 0q1.5 -3 3 0t3 0q1.5 -3 3 0t3 0q1.5 -3 3 0t3 0q1.5 -3 3 0t3 0q1.5 -3 3 0t3 0q1.5 -3 3 0t3 0q1.5 -3 3 0t3 0q1.5 -3 3 0t3 0q1.5 -3 3 0t3 0q1.5 -3 3 0t3 0q1.5 -3 3 0t3 0q1.5 -3 3 0t3 0q1.5 -3 3 0t3 0q1.5 -3 3 0t3 0q1.5 -3 3 0t3 0q1.5 -3 3 0t3 0q1.5 -3 3 0t3 0q1.5 -3 3 0t3 0q1.5 -3 3 0t3 0" fill="none" stroke="#a45325" stroke-width="0.4" stroke-dasharray="none"/>
+<text transform="translate(72 -4) rotate(0)" fill="#203d3c" font-family="Arial" font-size="3.3" text-anchor="middle" font-weight="700">Curtain wall</text>
+<rect x="42" y="46.6" width="54" height="77" rx="1" fill="#bd945d" stroke="#83694e" stroke-width=".3"/>
+<rect x="42" y="46.6" width="54" height="75" rx="2" fill="#fffdf8" stroke="#83694e" stroke-width=".3"/>
+<rect x="42" y="49" width="54" height="43" fill="#a9ab81"/>
+<rect x="44" y="102" width="24" height="16" rx="2" fill="#ede3cf" stroke="#83694e" stroke-width=".3"/>
+<rect x="70" y="102" width="24" height="16" rx="2" fill="#ede3cf" stroke="#83694e" stroke-width=".3"/>
+<text transform="translate(69 68) rotate(0)" fill="#203d3c" font-family="Arial" font-size="3.3" text-anchor="middle" font-weight="700">Double bed</text>
+<text transform="translate(69 74) rotate(0)" fill="#203d3c" font-family="Arial" font-size="3.3" text-anchor="middle" font-weight="700">54 × 75″</text>
+<rect x="120" y="69.6" width="24" height="54" rx="0" fill="#e1d6c6" stroke="#83694e" stroke-width=".3"/>
+<path d="M122 71v51M122 96h21" fill="none" stroke="#476865" stroke-width="0.4" stroke-dasharray="none"/>
+<text transform="translate(132 96) rotate(-90)" fill="#203d3c" font-family="Arial" font-size="3.3" text-anchor="middle" font-weight="700">Sliding wardrobe   54 × 24″</text>
+<path d="M88 8H144V68H120V20H88Z" fill="#d8ae79" stroke="#936841" stroke-width=".4"/>
+<text transform="translate(112 15) rotate(0)" fill="#203d3c" font-family="Arial" font-size="3.3" text-anchor="middle" font-weight="700">Window return</text>
+<text transform="translate(125 47) rotate(-90)" fill="#203d3c" font-family="Arial" font-size="3.3" text-anchor="middle" font-weight="700">60 × 24″ desk</text>
+<rect x="140" y="21" width="1.6" height="26" rx="0" fill="#203d3c" stroke="#83694e" stroke-width=".3"/>
+<rect x="130" y="24" width="5" height="17" rx="0.6" fill="#665847" stroke="#83694e" stroke-width=".3"/>
+<rect x="96" y="21" width="24" height="24" rx="5" fill="#a5a68a" stroke="#83694e" stroke-width=".3"/>
+<path d="M99 25V41" fill="none" stroke="#203d3c" stroke-width="0.7" stroke-dasharray="none"/>
+<path d="M95 33H61m4 -4l-4 4 4 4" fill="none" stroke="#476865" stroke-width="0.5" stroke-dasharray="none"/>
+<text transform="translate(77 28) rotate(0)" fill="#203d3c" font-family="Arial" font-size="3.3" text-anchor="middle" font-weight="700">Chair travel</text>
+<path d="M96 84h24m-24 -2v4m24 -4v4" fill="none" stroke="#476865" stroke-width="0.45" stroke-dasharray="none"/>
+<text transform="translate(108 80) rotate(0)" fill="#203d3c" font-family="Arial" font-size="3.3" text-anchor="middle" font-weight="700">24″ aisle</text>
+<rect x="1" y="48" width="2" height="32" fill="#203d3c"/>
+<text transform="translate(8 64) rotate(-90)" fill="#203d3c" font-family="Arial" font-size="3.3" text-anchor="middle" font-weight="700">Pivot TV</text>
+<path d="M20 48V132" fill="none" stroke="#476865" stroke-width="0.5" stroke-dasharray="2 2"/>
+<text transform="translate(21 139) rotate(0)" fill="#203d3c" font-family="Arial" font-size="3.3" text-anchor="middle" font-weight="700">42″ passage</text>
+<text transform="translate(69 130) rotate(0)" fill="#203d3c" font-family="Arial" font-size="3.3" text-anchor="middle" font-weight="700">Headboard</text>
+<text transform="translate(30 93) rotate(-90)" fill="#203d3c" font-family="Arial" font-size="3.3" text-anchor="middle" font-weight="700">Entry route</text>
+</g>
+<text transform="translate(55 1005) rotate(0)" fill="#476865" font-family="Arial" font-size="16" text-anchor="start" font-weight="700">ROOM FIT    /    PROVISIONAL DIMENSIONS</text>
+<text transform="translate(55 1045) rotate(0)" fill="#203d3c" font-family="Arial" font-size="22" text-anchor="start" font-weight="700">A shallow return keeps the chair clear of the foot of the bed.</text>
+<text transform="translate(55 1084) rotate(0)" fill="#203d3c" font-family="Arial" font-size="19" text-anchor="start" font-weight="400">The 56 × 12″ window section includes the desk corner. Leave 8″ for curtains.</text>
+<text transform="translate(55 1116) rotate(0)" fill="#203d3c" font-family="Arial" font-size="19" text-anchor="start" font-weight="400">The 26.6″ gap at the foot fits a compact 24″ chair. Check the caster base and arms.</text>
+<text transform="translate(55 1148) rotate(0)" fill="#203d3c" font-family="Arial" font-size="19" text-anchor="start" font-weight="400">The wardrobe aisle assumes a flush bed frame. Wider rails reduce that clearance.</text>
+<path d="M55 1190H900" fill="none" stroke="#b4c4bc" stroke-width="1" stroke-dasharray="none"/>
+<text transform="translate(55 1230) rotate(0)" fill="#476865" font-family="Arial" font-size="17" text-anchor="start" font-weight="400">The TV is now side-on to the bed. Test the swivel from the pillows before mounting.</text>
+<text transform="translate(55 1263) rotate(0)" fill="#476865" font-family="Arial" font-size="17" text-anchor="start" font-weight="400">Check window swing, sill height, curtain folds and finished wall sizes on site.</text>
+<text transform="translate(55 1296) rotate(0)" fill="#476865" font-family="Arial" font-size="17" text-anchor="start" font-weight="400">Lighting 01   /   Warm indirect light, plain ceiling and concealed curtain wash.</text>
+</svg>

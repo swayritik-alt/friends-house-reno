@@ -1,0 +1,68 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kitchen · Before and after</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f7f6f1;color:#22372e;font:1rem system-ui}
+main{margin:auto;width:min(100%,540px);padding:12px}
+header,footer,nav,section{display:flex;align-items:center;justify-content:space-between;gap:6px}
+h1{font:normal 1.7rem Georgia;margin:0}header span{font-size:.9rem}
+nav{margin:12px 0}button{font:inherit;cursor:pointer;color:inherit;background:none;border:none;padding:0;touch-action:manipulation}
+nav button{position:relative;flex:1;aspect-ratio:1;border-radius:9px;background-size:cover;background-position:center;box-shadow:inset 0 -23px 17px -12px #000a;color:white;text-shadow:0 1px 3px black;display:grid;align-items:end;padding:2px;font-size:.9rem}
+nav button[aria-pressed=true]{outline:3px solid #29583f;outline-offset:1px}
+section{flex-wrap:wrap;justify-content:center;margin:10px 0}
+section button,footer button{border:1px solid #d1d3ca;border-radius:22px;min-height:40px;padding:6px 10px;font-size:.9rem;background:white}
+section button:before{content:'';display:inline-block;background:var(--swatch);width:14px;height:14px;border-radius:50%;margin-right:6px;vertical-align:-2px;border:1px solid #ffffff66}
+button[aria-pressed=true]{background-color:#244635;color:white}
+figure{position:relative;margin:0 auto;width:min(100%,max(255px,calc((100svh - 300px)*.75)));aspect-ratio:3/4;border-radius:12px;overflow:hidden;--x:35%;background:#e6e4dd}
+img,input{position:absolute;inset:0;width:100%;height:100%;margin:0}
+#before{clip-path:inset(0 calc(100% - var(--x)) 0 0)}
+i{position:absolute;left:var(--x);height:100%;width:2px;background:white;top:0}
+i:after{content:'❮   ❯';white-space:pre;position:absolute;top:50%;transform:translate(-50%,-50%);background:white;border-radius:50%;width:42px;text-align:center;font:16px/42px system-ui}
+input{opacity:0;cursor:ew-resize;touch-action:pan-y pinch-zoom}
+figure:focus-within{outline:2px solid #29583f}
+footer{justify-content:center;margin-top:10px}footer button{flex:1}
+p{text-align:center;font-size:.9rem;margin:8px 0;color:#52645b}
+output{position:absolute;bottom:8px;left:50%;transform:translateX(-50%);color:white;background:#203327de;padding:6px 12px;border-radius:20px;white-space:nowrap;pointer-events:none}output:empty{display:none}
+</style>
+<main><header><h1>6 × 9 ft kitchen</h1><span aria-live="polite"></span></header>
+<nav aria-label="Original photo angles"></nav>
+<figure><img id="after" alt="Kitchen design"><img id="before" alt="Original kitchen"><i></i><input aria-label="Percentage of original photo visible" type="range" value="35"><output aria-live="polite"></output></figure>
+<footer><button data-value="100">Before</button><button data-value="50">Split view</button><button data-value="0">After</button></footer>
+<section aria-label="Cabinet finish"></section>
+<p>Drag across the photo to compare.</p></main>
+<script>
+const $=s=>document.querySelector(s), range=$('input'), finishes=['01-Taupe','02-Sage','03-Pearl','04-Champagne','05-Teak'], titles=['Taupe','Sage & ivory','Pearl','Champagne','Teak'], views=['Sink wall','Doorway','Sink detail','High angle','Fridge','Corner','Cooktop'];
+let angle=2,theme=1,request=0;
+function show(x){
+ range.value=x;
+ $('figure').style.setProperty('--x',x+'%');
+ $('i').hidden=x==0||x==100;
+ document.querySelectorAll('footer button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.value==x))
+}
+function build(container,labels,select){
+ labels.forEach((label,j)=>{
+ const b=document.createElement('button');
+ b.title=label;b.setAttribute('aria-label',label);
+ if(container==='nav'){b.textContent=j+1;b.style.backgroundImage='url('+ (j+1)+'/thumb.jpg)'}
+ else {b.textContent=label;b.style.setProperty('--swatch',['#98775f','#93956c','#bab9b6','#d9b28c','#95572f'][j])}
+ b.onclick=()=>{select(j);render()};$(container).append(b)
+ })
+}
+build('nav',views,j=>angle=j+1);
+build('section',titles,j=>{theme=j;if(range.value==100)show(35)});
+function load(src){const im=new Image();return new Promise((ok,fail)=>{im.onload=()=>ok(im.src);im.onerror=fail;im.src=src})}
+async function render(){
+ const id=++request;
+ $('header span').textContent=angle+' / 7 · '+views[angle-1];
+ for(const [key,idx] of [['nav',angle-1],['section',theme]])Array.from($(key).children).forEach((b,j)=>b.setAttribute('aria-pressed',j===idx));
+ $('output').textContent='Loading…';
+ try{
+ const [a,b]=await Promise.all([load(angle+'/before.jpg'),load(angle+'/'+finishes[theme]+'.jpg')]);
+ if(id!==request)return;
+ $('#before').src=a;$('#after').src=b;$('#after').alt=titles[theme]+' · '+views[angle-1];$('output').textContent=''
+ }catch{if(id===request)$('output').textContent='Tap the finish to retry'}
+}
+range.oninput=()=>show(range.value);
+document.querySelectorAll('footer button').forEach(b=>b.onclick=()=>show(b.dataset.value));
+show(35);render()
+</script></html>

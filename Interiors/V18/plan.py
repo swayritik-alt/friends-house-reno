@@ -1,0 +1,52 @@
+from pathlib import Path
+p=Path(__file__).parent
+s=['<svg xmlns="http://www.w3.org/2000/svg" width="960" height="1350" viewBox="0 0 960 1350">']
+add=s.append
+ink='#203d3c'; dim='#476865'; paper='#faf9f4'; gold='#a45325'
+def box(x,y,w,h,c):add(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="{c}"/>')
+def line(d,c=ink,w=2,dash='none'):add(f'<path d="{d}" fill="none" stroke="{c}" stroke-width="{w}" stroke-dasharray="{dash}"/>')
+def txt(x,y,t,n=17,c=ink,a='middle',b=400,r=0,f='Arial'):
+ add(f'<text transform="translate({x} {y}) rotate({r})" fill="{c}" font-family="{f}" font-size="{n}" text-anchor="{a}" font-weight="{b}">{t}</text>')
+box(0,0,960,1350,paper)
+def t(x,y,a,n=18,c=ink,b=400):txt(x,y,a,n,c,'start',b)
+t(52,59,'ROOM 01    /    LAYOUT STUDY     18',16,dim,700)
+t(52,114,'Window bench and floating desk',38,ink,700)
+t(52,155,'12 ft × 10.3 ft   /   Top view   /   Dimensions in inches',19)
+def obj(x,y,w,h,c,r=1):add(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{r}" fill="{c}" stroke="#83694e" stroke-width=".35"/>')
+def l(x,y,a,r=0):txt(x,y,a,4.3,ink,b=700,r=r)
+for i in range(2):
+ Y=242+504*i
+ add(f'<g transform="translate(52 {Y}) scale(3.38)">')
+ box(0,0,144,123.6,'#f0e9dd')
+ line('M4 0H0V123.6 M48 0H96 M144 0V123.6H42',ink,1.7)
+ line('M4 0V44 M48 0 A44 44 0 0 1 4 44',dim,.45)
+ line('M96 0h48','#528b96',1.2)
+ l(26,-4,'Door');l(120,-4,'Window')
+ line('M0 4'+'q1.5 -3 3 0t3 0'*24,gold,.4)
+ l(72,-4,'Curtain')
+ for j in range(4):obj(68+18*j,8,18,14,'#ebcfa7')
+ l(104,17,'72 × 14 bench')
+ obj(66,23,78,55,'#c09c75')
+ obj(67,23.5,75,54,'#fffdf8')
+ box(69,24,14,53,'#85885e')
+ for a in (26,52):obj(119,a,16,22,'#ede3cf',2)
+ l(101,48,'Double');l(101,55,'54 × 75')
+ box(1,48,2,32,ink);l(9,64,'Pivot TV',-90)
+ line('M103 50L4 64',dim,.32,'2 2')
+ l(36,54,'66″ to wall')
+ w,d,c=(42,96,119) if not i else (90,42,54)
+ obj(w,99.6,54,24,'#e2d6c8');l(w+27,110,'Wardrobe');l(w+27,117,'54 × 24')
+ obj(d,103.6,48,20,'#d6a673');l(d+24,112,'Desk 48 × 20')
+ obj(c-12,118,27,2,ink)
+ obj(c-12,80,24,24,'#acc1b0',5);l(c,94,'Chair')
+ if i:line('M54 78V49m-3 4 3 -4 3 4',dim,.65)
+ l(21,131,'Passage')
+ add('</g>')
+ t(577,Y+25,['A    As rendered','B    More chair space'][i],23,ink,700)
+ rows=[['The desk sits in the corner.','The bed leaves 25.6″ to the','desk edge. A 24″ chair fits','but has little pullback room.','','A monitor arm frees up the','shallow desktop. Check the','chair base before ordering.'],['Move the desk to the passage','end. Sit toward its left side','for a straight pullback along','the foot of the bed.','','A 24″ base fits exactly here.','Allow less for real clearance.','Allow 21.6″ at the sliding','wardrobe doors.']][i]
+ for j,r in enumerate(rows):t(577,Y+72+29*j,r,18,dim)
+line('M52 1215H908','#bfcbc5',1)
+t(52,1250,'Allow 8″ for curtains and 1″ between bench and bed. Bed frame shown at 78 × 55″.',18)
+t(52,1285,'Match the cushion top to the mattress. Check window swing, lid travel and chair width.',17,dim)
+add('</svg>')
+(p/'Options.svg').write_text('\n'.join(s))

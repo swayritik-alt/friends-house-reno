@@ -1,0 +1,2 @@
+const fs=require('fs'),js=require('../../studio/node_modules/esbuild').buildSync({entryPoints:['room.js'],nodePaths:[process.cwd()+'/../../studio/node_modules'],bundle:true,minify:true,write:false}).outputFiles[0].text
+fs.writeFileSync('Room.html',fs.readFileSync('index.html','utf8').replace('PHOTO','data:image/png;base64,'+fs.readFileSync('Views.png').toString('base64')).replace('/*bundle*/',()=>js))
